@@ -1,0 +1,5 @@
+series,x,y
+baseline,40,600
+baseline,50,400
+candidate,50,520
+candidate,60,420

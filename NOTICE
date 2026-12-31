@@ -1,0 +1,12 @@
+Frontier Join
+Copyright 2026 Frontier Join contributors
+
+endpoint.patch includes context from NVIDIA/TensorRT-LLM
+Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+SPDX-License-Identifier: Apache-2.0
+https://github.com/NVIDIA/TensorRT-LLM/blob/75f552368beb3318963c051109596e27f3193225/examples/models/core/deepseek_v4/dspark_benchmark/analyze.py
+
+The patch changes the overlap test to retain a common endpoint.
+The Python comparison tool and its tests are independent implementations.
+The issue and a related upstream proposal are credited in REPRO.md.
+No NVIDIA affiliation or endorsement is implied.
